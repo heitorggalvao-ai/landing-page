@@ -1,0 +1,1043 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="theme-color" content="#070707" />
+  <title>Alta Joalheria de Axé — Catálogo</title>
+  <meta name="description" content="Alta joalheria de axé: guias e peças sob medida. Materiais premium, acabamento impecável. Encomendas via WhatsApp." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --bg:#070707;
+      --bg2:#0b0b0b;
+      --card: rgba(255,255,255,.03);
+      --stroke: rgba(255,255,255,.10);
+
+      --text:#f3f3f3;
+      --muted:#b8b8b8;
+
+      --gold:#c8a24a;
+      --gold2:#f2d27a;
+
+      --shadow: 0 24px 80px rgba(0,0,0,.65);
+      --shadow2: 0 12px 32px rgba(0,0,0,.45);
+
+      --radius: 18px;
+      --max: 1200px;
+
+      --title: "Playfair Display", serif;
+      --ui: Inter, system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+    }
+
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family: var(--ui);
+      color: var(--text);
+      background:
+        radial-gradient(900px 500px at 18% 18%, rgba(200,162,74,.10), transparent 60%),
+        radial-gradient(900px 500px at 82% 10%, rgba(242,210,122,.06), transparent 62%),
+        linear-gradient(180deg, var(--bg), var(--bg2));
+      overflow-x:hidden;
+    }
+
+    body::before{
+      content:"";
+      position:fixed; inset:0;
+      pointer-events:none;
+      background:
+        radial-gradient(circle at 35% 20%, rgba(255,255,255,.05), transparent 55%),
+        repeating-linear-gradient(0deg, rgba(255,255,255,.03) 0 1px, transparent 1px 18px);
+      opacity:.10;
+      mix-blend-mode: overlay;
+    }
+
+    a{color:inherit;text-decoration:none}
+    .container{width:min(var(--max), calc(100% - 40px)); margin:0 auto;}
+
+    header{
+      position:sticky; top:0; z-index:50;
+      background: linear-gradient(180deg, rgba(7,7,7,.86), rgba(7,7,7,.62));
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid rgba(255,255,255,.06);
+    }
+    .nav{
+      display:flex; align-items:center; justify-content:space-between;
+      gap:14px;
+      padding: 12px 0;
+    }
+    .brand{
+      display:flex; align-items:center; gap:12px;
+      min-width: 220px;
+    }
+    .logoBox{
+      width:44px; height:44px;
+      border-radius: 14px;
+      border:1px solid rgba(200,162,74,.35);
+      background:
+        radial-gradient(16px 16px at 30% 30%, rgba(242,210,122,.35), transparent 60%),
+        linear-gradient(135deg, rgba(200,162,74,.14), rgba(255,255,255,.02));
+      box-shadow: 0 16px 40px rgba(0,0,0,.50);
+      display:grid; place-items:center;
+      position:relative;
+      overflow:hidden;
+    }
+    .logoBox::after{
+      content:"";
+      position:absolute; inset:8px;
+      border:1px solid rgba(242,210,122,.18);
+      border-radius: 12px;
+      transform: rotate(10deg);
+    }
+    .brandText{line-height:1.05}
+    .brandText b{
+      font-family: var(--title);
+      letter-spacing:.4px;
+      display:block;
+      font-size: 14px;
+    }
+    .brandText span{
+      display:block;
+      color: var(--muted);
+      font-weight:700;
+      font-size: 12px;
+      margin-top:3px;
+    }
+
+    nav ul{
+      list-style:none;
+      display:flex;
+      gap:22px;
+      padding:0; margin:0;
+      align-items:center;
+      justify-content:center;
+      flex-wrap:wrap;
+    }
+    nav a{
+      color: #eaeaea;
+      font-weight:700;
+      letter-spacing:.9px;
+      font-size: 12px;
+      text-transform: uppercase;
+      opacity:.92;
+      padding: 10px 10px;
+      border-radius: 12px;
+      border: 1px solid transparent;
+      transition: .15s ease;
+    }
+    nav a:hover{
+      border-color: rgba(200,162,74,.25);
+      background: rgba(200,162,74,.06);
+      opacity: 1;
+    }
+
+    .navRight{
+      display:flex; align-items:center; gap:10px;
+      min-width: 220px;
+      justify-content:flex-end;
+    }
+    .iconBtn{
+      width:42px; height:42px;
+      border-radius: 14px;
+      border:1px solid rgba(255,255,255,.10);
+      background: rgba(255,255,255,.03);
+      display:grid; place-items:center;
+      cursor:pointer;
+      transition:.15s ease;
+      position:relative;
+    }
+    .iconBtn:hover{
+      border-color: rgba(200,162,74,.30);
+      background: rgba(200,162,74,.06);
+      transform: translateY(-1px);
+      box-shadow: var(--shadow2);
+    }
+    .badge{
+      position:absolute;
+      top:-6px; right:-6px;
+      min-width:18px; height:18px;
+      padding:0 6px;
+      border-radius: 999px;
+      background: linear-gradient(135deg, var(--gold), var(--gold2));
+      color:#111;
+      font-weight:900;
+      font-size:12px;
+      border:1px solid rgba(255,255,255,.18);
+      display:grid; place-items:center;
+    }
+
+    .hero{
+      padding: 42px 0 26px;
+      min-height: 72vh;
+      display:flex;
+      align-items:center;
+    }
+    .heroGrid{
+      display:grid;
+      grid-template-columns: 1.15fr .85fr;
+      gap: 22px;
+      align-items:stretch;
+    }
+    .heroLeft{ padding: 14px 0; }
+    .kicker{
+      color: var(--gold);
+      font-weight:800;
+      letter-spacing: .8px;
+      opacity: .95;
+      margin-bottom: 10px;
+    }
+    .heroTitle{
+      font-family: var(--title);
+      margin: 0;
+      line-height: .95;
+      font-size: clamp(46px, 6vw, 72px);
+      letter-spacing: .6px;
+    }
+    .heroTitle .gold{ color: var(--gold); }
+    .heroSub{
+      margin-top: 14px;
+      max-width: 62ch;
+      color: var(--muted);
+      line-height: 1.8;
+      font-weight: 600;
+      font-size: 14px;
+      position:relative;
+      padding-left: 16px;
+    }
+    .heroSub::before{
+      content:"";
+      position:absolute; left:0; top:7px;
+      width: 2px; height: calc(100% - 14px);
+      background: linear-gradient(180deg, rgba(200,162,74,.85), rgba(200,162,74,.10));
+      border-radius: 99px;
+    }
+
+    .ctaRow{
+      margin-top: 22px;
+      display:flex; gap:14px; flex-wrap:wrap;
+      align-items:center;
+    }
+
+    .btn{
+      display:inline-flex; align-items:center; justify-content:center;
+      gap:10px;
+      padding: 14px 18px;
+      border-radius: 0;
+      font-weight: 900;
+      letter-spacing: .9px;
+      text-transform: uppercase;
+      font-size: 12px;
+      border: 1px solid transparent;
+      cursor:pointer;
+      transition: .15s ease;
+      user-select:none;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .btn.primary{
+      background: linear-gradient(135deg, var(--gold), var(--gold2));
+      color:#121212;
+      border-color: rgba(255,255,255,.10);
+      box-shadow: 0 18px 50px rgba(200,162,74,.18);
+    }
+    .btn.primary:hover{filter:saturate(1.05); transform: translateY(-1px);}
+    .btn.outline{
+      background: transparent;
+      color: var(--gold2);
+      border-color: rgba(200,162,74,.45);
+    }
+    .btn.outline:hover{
+      background: rgba(200,162,74,.08);
+      transform: translateY(-1px);
+      box-shadow: var(--shadow2);
+    }
+
+    .heroRight{
+      border: 1px solid rgba(255,255,255,.08);
+      background: rgba(0,0,0,.24);
+      border-radius: var(--radius);
+      overflow:hidden;
+      box-shadow: var(--shadow);
+      position:relative;
+    }
+    .heroRight::before{
+      content:"";
+      position:absolute; inset:-1px;
+      background:
+        linear-gradient(180deg, rgba(0,0,0,.08), rgba(0,0,0,.86)),
+        url("kayfolhudo.png") center/cover no-repeat;
+      opacity: .85;
+      transform: scale(1.03);
+      filter: contrast(1.07) saturate(1.02);
+    }
+    .heroRight::after{
+      content:"";
+      position:absolute; inset:0;
+      background:
+        radial-gradient(520px 300px at 35% 25%, rgba(200,162,74,.16), transparent 60%),
+        linear-gradient(180deg, rgba(7,7,7,.18), rgba(7,7,7,.92));
+    }
+    .heroCardInner{
+      position:relative;
+      z-index:2;
+      padding: 18px;
+      display:flex;
+      flex-direction:column;
+      justify-content:flex-end;
+      min-height: 420px;
+      gap:10px;
+    }
+    .heroCardInner .miniTitle{
+      font-family: var(--title);
+      letter-spacing:.5px;
+      margin:0;
+      font-size: 18px;
+    }
+    .heroCardInner p{
+      margin:0;
+      color: var(--muted);
+      line-height: 1.7;
+      font-weight: 600;
+      font-size: 13px;
+    }
+    .chips{display:flex; gap:8px; flex-wrap:wrap; margin-top: 10px;}
+    .chip{
+      font-size: 12px;
+      font-weight: 800;
+      color: #e9e2d1;
+      border: 1px solid rgba(200,162,74,.28);
+      background: rgba(200,162,74,.08);
+      padding: 8px 10px;
+      border-radius: 999px;
+      letter-spacing: .2px;
+    }
+
+    section{padding: 48px 0;}
+    .sectionHead{
+      display:flex;
+      align-items:flex-end;
+      justify-content:space-between;
+      gap:16px;
+      flex-wrap:wrap;
+      margin-bottom: 18px;
+    }
+    .sectionHead h2{
+      margin:0;
+      font-family: var(--title);
+      letter-spacing:.6px;
+      font-size: 26px;
+    }
+    .sectionHead p{
+      margin:0;
+      color: var(--muted);
+      max-width: 70ch;
+      line-height:1.8;
+      font-weight: 600;
+      font-size: 14px;
+    }
+
+    .grid{
+      display:grid;
+      grid-template-columns: repeat(12, 1fr);
+      gap: 16px;
+    }
+
+    .collection{
+      grid-column: span 4;
+      border: 1px solid rgba(255,255,255,.08);
+      background: rgba(255,255,255,.02);
+      border-radius: var(--radius);
+      overflow:hidden;
+      box-shadow: var(--shadow2);
+      transition: .18s ease;
+      position:relative;
+      min-height: 250px;
+    }
+    .collection:hover{
+      transform: translateY(-2px);
+      border-color: rgba(200,162,74,.25);
+    }
+    .collection .img{
+      position:absolute; inset:0;
+      background: center/cover no-repeat;
+      filter: contrast(1.08) saturate(1.02);
+      background-image:url("kayfolhudo.png");
+    }
+    .collection::after{
+      content:"";
+      position:absolute; inset:0;
+      background:
+        radial-gradient(560px 320px at 35% 20%, rgba(200,162,74,.14), transparent 60%),
+        linear-gradient(180deg, rgba(0,0,0,.10), rgba(0,0,0,.86));
+    }
+    .collection .info{
+      position:relative; z-index:2;
+      padding: 16px;
+      display:flex;
+      flex-direction:column;
+      justify-content:flex-end;
+      height:100%;
+      gap:8px;
+    }
+    .collection b{
+      font-family: var(--title);
+      letter-spacing:.5px;
+      font-size: 18px;
+    }
+    .collection span{
+      color: var(--muted);
+      line-height:1.7;
+      font-weight:600;
+      font-size: 13px;
+    }
+    .linkGold{
+      margin-top: 10px;
+      display:inline-flex;
+      align-items:center;
+      gap:10px;
+      font-weight: 900;
+      color: var(--gold2);
+      letter-spacing: .8px;
+      text-transform: uppercase;
+      font-size: 12px;
+      cursor:pointer;
+    }
+
+    .product{
+      grid-column: span 3;
+      border: 1px solid rgba(255,255,255,.08);
+      background: rgba(255,255,255,.02);
+      border-radius: var(--radius);
+      overflow:hidden;
+      transition: .18s ease;
+    }
+    .product:hover{
+      transform: translateY(-2px);
+      border-color: rgba(200,162,74,.25);
+      box-shadow: var(--shadow2);
+    }
+    .pImg{
+      height: 170px;
+      background: center/cover no-repeat;
+      position:relative;
+      background-image:url("kayfolhudo.png");
+    }
+    .pImg::after{
+      content:"";
+      position:absolute; inset:0;
+      background: linear-gradient(180deg, rgba(0,0,0,.06), rgba(0,0,0,.72));
+    }
+    .pBody{padding: 14px;}
+    .pTop{display:flex; justify-content:space-between; gap:10px; align-items:flex-start;}
+    .pBody h3{margin:0; font-size: 14px; line-height:1.3;}
+    .price{
+      font-weight:1000;
+      color: var(--gold2);
+      white-space:nowrap;
+      letter-spacing:.3px;
+    }
+    .pBody p{
+      margin: 8px 0 0;
+      color: var(--muted);
+      line-height:1.7;
+      font-weight:600;
+      font-size: 13px;
+    }
+    .pActions{
+      margin-top: 12px;
+      display:flex;
+      gap:10px;
+      flex-wrap:wrap;
+      align-items:center;
+      justify-content:space-between;
+    }
+    .miniBtn{
+      padding: 10px 12px;
+      border-radius: 0;
+      border: 1px solid rgba(200,162,74,.35);
+      background: rgba(200,162,74,.06);
+      color: var(--gold2);
+      font-weight: 900;
+      letter-spacing: .8px;
+      text-transform: uppercase;
+      font-size: 11px;
+      cursor:pointer;
+      transition: .15s ease;
+    }
+    .miniBtn:hover{background: rgba(200,162,74,.10); transform: translateY(-1px);}
+    .miniBtn.fill{
+      background: linear-gradient(135deg, var(--gold), var(--gold2));
+      color:#141414;
+      border-color: rgba(255,255,255,.10);
+    }
+
+    .overlay{
+      position:fixed; inset:0;
+      background: rgba(0,0,0,.70);
+      opacity:0; pointer-events:none;
+      transition: .2s ease;
+      z-index:80;
+    }
+    .overlay.show{opacity:1; pointer-events:auto;}
+
+    .modal{
+      position:fixed; inset:0;
+      display:grid; place-items:center;
+      padding: 18px;
+      opacity:0; pointer-events:none;
+      transition: .2s ease;
+      z-index:90;
+    }
+    .modal.show{opacity:1; pointer-events:auto;}
+
+    .modalBox{
+      width: min(980px, 96vw);
+      border: 1px solid rgba(255,255,255,.10);
+      border-radius: var(--radius);
+      overflow:hidden;
+      background: rgba(10,10,10,.78);
+      backdrop-filter: blur(14px);
+      box-shadow: var(--shadow);
+      display:grid;
+      grid-template-columns: 1fr 1fr;
+      min-height: 440px;
+    }
+    .mImg{
+      background: center/cover no-repeat;
+      min-height: 240px;
+      position:relative;
+      background-image:url("kayfolhudo.png");
+    }
+    .mImg::after{
+      content:"";
+      position:absolute; inset:0;
+      background: radial-gradient(520px 300px at 30% 25%, rgba(200,162,74,.16), transparent 60%),
+                  linear-gradient(180deg, rgba(0,0,0,.08), rgba(0,0,0,.78));
+    }
+    .mBody{padding: 18px;}
+    .mHead{display:flex; justify-content:space-between; gap:10px; align-items:flex-start;}
+    .mBody h3{
+      margin:0;
+      font-family: var(--title);
+      letter-spacing:.4px;
+      font-size: 20px;
+    }
+    .mMeta{
+      margin-top: 8px;
+      color: var(--gold2);
+      font-weight: 900;
+      letter-spacing: .3px;
+    }
+    .mBody p{
+      margin: 12px 0 0;
+      color: var(--muted);
+      line-height: 1.85;
+      font-weight: 600;
+      font-size: 14px;
+    }
+    .closeX{
+      width:42px; height:42px;
+      border-radius: 14px;
+      border:1px solid rgba(255,255,255,.10);
+      background: rgba(255,255,255,.03);
+      color: var(--text);
+      cursor:pointer;
+      font-weight: 1000;
+      transition:.15s ease;
+    }
+    .closeX:hover{border-color: rgba(200,162,74,.30); background: rgba(200,162,74,.06); transform: translateY(-1px);}
+
+    .mBtns{display:flex; gap:10px; flex-wrap:wrap; margin-top: 16px;}
+
+    footer{
+      padding: 26px 0 38px;
+      border-top: 1px solid rgba(255,255,255,.06);
+      color: var(--muted);
+    }
+    .footerRow{
+      display:flex; justify-content:space-between; align-items:center;
+      gap:14px; flex-wrap:wrap;
+    }
+    .small{font-size:12px; font-weight:650; line-height:1.7;}
+
+    .whatsFloat{
+      position: fixed;
+      right: 18px;
+      bottom: 18px;
+      z-index: 200;
+      display:flex;
+      gap:10px;
+      align-items:center;
+      padding: 12px 14px;
+      border: 1px solid rgba(200,162,74,.35);
+      background: rgba(0,0,0,.60);
+      backdrop-filter: blur(12px);
+      box-shadow: var(--shadow2);
+      cursor:pointer;
+      user-select:none;
+    }
+    .whatsDot{
+      width:10px; height:10px;
+      border-radius: 999px;
+      background: linear-gradient(135deg, var(--gold), var(--gold2));
+      box-shadow: 0 0 18px rgba(200,162,74,.35);
+    }
+    .whatsFloat b{
+      font-size: 12px;
+      letter-spacing: .8px;
+      text-transform: uppercase;
+    }
+    .whatsFloat span{
+      display:block;
+      font-size: 12px;
+      color: var(--muted);
+      font-weight: 650;
+      margin-top: 2px;
+    }
+
+    @media (max-width: 980px){
+      .heroGrid{grid-template-columns:1fr}
+      .heroRight{min-height: 340px}
+      .collection{grid-column: span 6;}
+      .product{grid-column: span 6;}
+      .modalBox{grid-template-columns: 1fr;}
+    }
+    @media (max-width: 640px){
+      nav ul{display:none}
+      .brand{min-width:auto}
+      .navRight{min-width:auto}
+      .collection{grid-column: span 12;}
+      .product{grid-column: span 12;}
+      .btn{width:100%; justify-content:center}
+      .whatsFloat{left:18px; right:18px; justify-content:center}
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <div class="container">
+      <div class="nav">
+        <div class="brand">
+          <div class="logoBox" aria-hidden="true">✶</div>
+          <div class="brandText">
+            <b>ARUANDÊ</b>
+            <span>Ancestralidade & excelência</span>
+          </div>
+        </div>
+
+        <nav aria-label="Menu">
+          <ul>
+            <li><a href="#inicio">Início</a></li>
+            <li><a href="#colecoes">Coleções</a></li>
+            <li><a href="#sobmedida">Sob medida</a></li>
+            <li><a href="#conhecimento">Conhecimento</a></li>
+            <li><a href="#contato">Contato</a></li>
+          </ul>
+        </nav>
+
+        <div class="navRight">
+          <button class="iconBtn" id="btnSearch" title="Pesquisar" type="button">🔎</button>
+          <button class="iconBtn" id="btnCart" title="Carrinho" type="button">
+            🛍️ <span class="badge" id="cartCount">0</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <section class="hero">
+      <div class="container">
+        <div class="heroGrid">
+          <div class="heroLeft">
+            <div class="kicker">A arte de confeccionar o sagrado</div>
+
+            <h1 class="heroTitle">
+              ALTA<br>
+              <span class="gold">JOALHERIA</span><br>
+              DE AXÉ
+            </h1>
+
+            <div class="heroSub">
+              Mais que guias, ferramentas de conexão. Materiais premium, cristais legítimos e a mão
+              de quem respeita o fundamento.
+            </div>
+
+            <div class="ctaRow">
+              <a class="btn primary" href="#colecoes">Ver coleções</a>
+              <button class="btn outline" id="btnCustom" type="button">Customizar</button>
+            </div>
+          </div>
+
+          <div class="heroRight" aria-label="Destaque">
+            <div class="heroCardInner">
+              <h3 class="miniTitle">Coleção Ouro Negro</h3>
+              <p>Guias com acabamento impecável e estética premium. Espaço perfeito para sua foto destaque.</p>
+              <div class="chips">
+                <div class="chip">Materiais selecionados</div>
+                <div class="chip">Feito à mão</div>
+                <div class="chip">Sob encomenda</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="colecoes">
+      <div class="container">
+        <div class="sectionHead">
+          <div>
+            <h2>Coleções</h2>
+            <p>Crie “linhas” com identidades diferentes. Cada card pode abrir WhatsApp ou mostrar detalhes.</p>
+          </div>
+        </div>
+
+        <div class="grid">
+          <article class="collection" data-collection="Ouro Negro">
+            <div class="img"></div>
+            <div class="info">
+              <b>Ouro Negro</b>
+              <span>Peças de presença, contraste e brilho controlado.</span>
+              <div class="linkGold">Ver peças →</div>
+            </div>
+          </article>
+
+          <article class="collection" data-collection="Ancestral">
+            <div class="img"></div>
+            <div class="info">
+              <b>Ancestral</b>
+              <span>Design clássico com acabamento alto padrão.</span>
+              <div class="linkGold">Ver peças →</div>
+            </div>
+          </article>
+
+          <article class="collection" data-collection="Cristais">
+            <div class="img"></div>
+            <div class="info">
+              <b>Cristais</b>
+              <span>Texturas e energia: foco em pedras e detalhes.</span>
+              <div class="linkGold">Ver peças →</div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section aria-label="Produtos">
+      <div class="container">
+        <div class="sectionHead">
+          <div>
+            <h2>Peças em destaque</h2>
+            <p>Agora todas as fotos (exceto background) usam <b>kayfolhudo.png</b>.</p>
+          </div>
+        </div>
+
+        <div class="grid" id="productsGrid"></div>
+      </div>
+    </section>
+
+    <section id="sobmedida">
+      <div class="container">
+        <div class="sectionHead">
+          <div>
+            <h2>Sob medida</h2>
+            <p>Seção “premium” para vender personalização. Ideal pra aumentar ticket.</p>
+          </div>
+        </div>
+
+        <div class="grid">
+          <div class="collection" style="grid-column: span 12; min-height: 240px;">
+            <div class="img"></div>
+            <div class="info">
+              <b>Customização guiada</b>
+              <span>Escolha cores, tamanho, detalhes e acabamento. Atendimento direto no WhatsApp para fechar.</span>
+              <div style="display:flex; gap:12px; flex-wrap:wrap; margin-top:10px;">
+                <button class="btn primary" id="btnWhatsSobMedida" type="button">Falar no WhatsApp</button>
+                <button class="btn outline" id="btnOpenModalCustom" type="button">Como funciona</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="conhecimento">
+      <div class="container">
+        <div class="sectionHead">
+          <div>
+            <h2>Conhecimento</h2>
+            <p>Cards de conteúdo (todos com a mesma imagem agora).</p>
+          </div>
+        </div>
+
+        <div class="grid">
+          <article class="product" style="grid-column: span 4;">
+            <div class="pImg"></div>
+            <div class="pBody">
+              <div class="pTop">
+                <h3>Materiais & acabamento</h3>
+                <div class="price">Guia</div>
+              </div>
+              <p>Explique qualidade, resistência, fechos, pedras e o que torna premium.</p>
+              <div class="pActions">
+                <button class="miniBtn" type="button" data-article="Materiais">Ler →</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product" style="grid-column: span 4;">
+            <div class="pImg"></div>
+            <div class="pBody">
+              <div class="pTop">
+                <h3>Cuidados com a peça</h3>
+                <div class="price">Cuidado</div>
+              </div>
+              <p>Ensina a conservar: banho, mar, limpeza, armazenamento, etc.</p>
+              <div class="pActions">
+                <button class="miniBtn" type="button" data-article="Cuidados">Ler →</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product" style="grid-column: span 4;">
+            <div class="pImg"></div>
+            <div class="pBody">
+              <div class="pTop">
+                <h3>Como escolher</h3>
+                <div class="price">Dica</div>
+              </div>
+              <p>Ajuda o cliente a decidir sem perguntar tudo no WhatsApp.</p>
+              <div class="pActions">
+                <button class="miniBtn" type="button" data-article="Escolha">Ler →</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contato">
+      <div class="container">
+        <div class="sectionHead">
+          <div>
+            <h2>Contato</h2>
+            <p>Encomendas e dúvidas. Você pode colocar Instagram e horários aqui.</p>
+          </div>
+        </div>
+
+        <div class="collection" style="grid-column: span 12; min-height: 220px;">
+          <div class="img"></div>
+          <div class="info">
+            <b>Atendimento</b>
+            <span>Chama no WhatsApp para orçamento, personalização e fechamento da encomenda.</span>
+            <div style="display:flex; gap:12px; flex-wrap:wrap; margin-top:10px;">
+              <button class="btn primary" id="btnWhatsContato" type="button">WhatsApp</button>
+              <button class="btn outline" id="btnCopyPix" type="button">Copiar Pix</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="container">
+        <div class="footerRow">
+          <div class="small">© <span id="year"></span> ARUANDÊ — Todos os direitos reservados.</div>
+          <div class="small">Luxo • Preto & Dourado • Responsivo</div>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <div class="whatsFloat" id="whatsFloat" role="button" aria-label="Falar no WhatsApp">
+    <div class="whatsDot" aria-hidden="true"></div>
+    <div>
+      <b>WhatsApp</b>
+      <span>Encomendar / tirar dúvidas</span>
+    </div>
+  </div>
+
+  <div class="overlay" id="overlay"></div>
+  <div class="modal" id="modal">
+    <div class="modalBox">
+      <div class="mImg" id="mImg"></div>
+      <div class="mBody">
+        <div class="mHead">
+          <div>
+            <h3 id="mTitle">Título</h3>
+            <div class="mMeta" id="mMeta">R$ 0,00</div>
+          </div>
+          <button class="closeX" id="closeModal" type="button">✕</button>
+        </div>
+
+        <p id="mDesc"></p>
+
+        <div class="mBtns">
+          <button class="btn primary" id="mWhats" type="button">Pedir no WhatsApp</button>
+          <button class="btn outline" id="mClose2" type="button">Voltar</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // ======= EDITE AQUI =======
+    const WHATSAPP = "5519993022178"; // <-- TROQUE: 55 + DDD + número (só números)
+    const PIX_KEY  = "SUA-CHAVE-PIX-AQUI";
+    const BRAND    = "ARUANDÊ";
+
+    // Todas as imagens do site (exceto background) apontam para:
+    const SITE_IMAGE = "kayfolhudo.png";
+
+    const PRODUCTS = [
+      { id:"p1", name:"Guia Premium — Ouro Negro", price:129.90, image:SITE_IMAGE, desc:"Acabamento premium, presença e alinhamento. Ideal para quem quer peça de destaque." },
+      { id:"p2", name:"Guia Colorida — Kayfolhudo", price:89.90,  image:SITE_IMAGE, desc:"Troque a foto e a descrição. Aqui é sua peça real com estética premium." },
+      { id:"p3", name:"Guia Cristais — Edição",     price:149.90, image:SITE_IMAGE, desc:"Cristais em harmonia com acabamento alto padrão. Fechamento via WhatsApp." },
+      { id:"p4", name:"Kit Sob Medida — Personalização", price:199.90, image:SITE_IMAGE, desc:"Para personalizar cores/tamanho/detalhes. Atendimento guiado do começo ao fim." }
+    ];
+
+    const el = (id)=>document.getElementById(id);
+    const fmt = (v)=>v.toLocaleString("pt-BR",{style:"currency",currency:"BRL"});
+
+    let cartCount = 0;
+    function updateCart(n=0){
+      cartCount = Math.max(0, cartCount + n);
+      el("cartCount").textContent = cartCount;
+    }
+
+    function openWhats(text){
+      const msg = encodeURIComponent(text);
+      window.open(`https://wa.me/${WHATSAPP}?text=${msg}`, "_blank", "noopener");
+    }
+
+    function renderProducts(){
+      const grid = el("productsGrid");
+      grid.innerHTML = PRODUCTS.map(p => `
+        <article class="product">
+          <div class="pImg" style="background-image:url('${p.image}')"></div>
+          <div class="pBody">
+            <div class="pTop">
+              <h3>${p.name}</h3>
+              <div class="price">${fmt(p.price)}</div>
+            </div>
+            <p>${p.desc}</p>
+            <div class="pActions">
+              <button class="miniBtn" type="button" data-action="details" data-id="${p.id}">Detalhes</button>
+              <button class="miniBtn fill" type="button" data-action="add" data-id="${p.id}">Adicionar</button>
+            </div>
+          </div>
+        </article>
+      `).join("");
+
+      grid.querySelectorAll("button").forEach(btn=>{
+        btn.addEventListener("click", ()=>{
+          const id = btn.getAttribute("data-id");
+          const action = btn.getAttribute("data-action");
+          const p = PRODUCTS.find(x=>x.id===id);
+          if(!p) return;
+
+          if(action === "add"){
+            updateCart(1);
+            openModal(p);
+          }
+          if(action === "details"){
+            openModal(p);
+          }
+        });
+      });
+    }
+
+    const overlay = el("overlay");
+    const modal = el("modal");
+    let current = null;
+
+    function openModal(p){
+      current = p;
+      el("mImg").style.backgroundImage = `url('${SITE_IMAGE}')`;
+      el("mTitle").textContent = p.name;
+      el("mMeta").textContent = fmt(p.price);
+      el("mDesc").textContent = p.desc;
+
+      overlay.classList.add("show");
+      modal.classList.add("show");
+    }
+    function closeModal(){
+      overlay.classList.remove("show");
+      modal.classList.remove("show");
+    }
+    el("closeModal").addEventListener("click", closeModal);
+    el("mClose2").addEventListener("click", closeModal);
+    overlay.addEventListener("click", closeModal);
+    document.addEventListener("keydown", (e)=>{ if(e.key==="Escape") closeModal(); });
+
+    el("mWhats").addEventListener("click", ()=>{
+      if(!current) return;
+      openWhats(`Olá! Vim pelo site da ${BRAND}.\nQuero encomendar: ${current.name}\nValor: ${fmt(current.price)}\n\nPode me tirar dúvidas e passar prazo?`);
+    });
+
+    el("btnCart").addEventListener("click", ()=>{
+      openWhats(`Olá! Vim pelo site da ${BRAND}.\nQuero fazer uma encomenda.\n(Itens no carrinho: ${cartCount})\n\nPode me ajudar?`);
+    });
+    el("btnSearch").addEventListener("click", ()=>{
+      const q = prompt("Pesquisar (ex: ouro, cristal, colorida):");
+      if(!q) return;
+      const found = PRODUCTS.filter(p => (p.name+p.desc).toLowerCase().includes(q.toLowerCase()));
+      alert(found.length ? `Encontrado: \n- ${found.map(x=>x.name).join("\n- ")}` : "Nada encontrado.");
+    });
+
+    el("btnCustom").addEventListener("click", ()=>{
+      document.querySelector("#sobmedida").scrollIntoView({behavior:"smooth"});
+    });
+    el("btnWhatsSobMedida").addEventListener("click", ()=>{
+      openWhats(`Olá! Vim pelo site da ${BRAND}.\nQuero fazer uma peça SOB MEDIDA.\n\nMe explica como funciona?`);
+    });
+    el("btnOpenModalCustom").addEventListener("click", ()=>{
+      openModal({
+        name:"Como funciona o Sob Medida",
+        price: 0,
+        image: SITE_IMAGE,
+        desc:"Modelo: você escolhe cores, tamanho, detalhes e acabamento. Depois fechamos prazo e pagamento. Edite este texto do seu jeito."
+      });
+    });
+
+    el("btnWhatsContato").addEventListener("click", ()=>{
+      openWhats(`Olá! Vim pelo site da ${BRAND}.\nQuero tirar uma dúvida / fazer uma encomenda.`);
+    });
+
+    el("btnCopyPix").addEventListener("click", ()=>{
+      navigator.clipboard?.writeText(PIX_KEY)
+        .then(()=>alert("Pix copiado ✅"))
+        .catch(()=>prompt("Copie manualmente:", PIX_KEY));
+    });
+
+    el("whatsFloat").addEventListener("click", ()=>{
+      openWhats(`Olá! Vim pelo site da ${BRAND}.\nQuero encomendar / tirar dúvidas.`);
+    });
+
+    document.querySelectorAll("[data-collection]").forEach(card=>{
+      card.addEventListener("click", ()=>{
+        const name = card.getAttribute("data-collection");
+        openWhats(`Olá! Vim pelo site da ${BRAND}.\nQuero ver peças da coleção: ${name}.\n\nPode me mostrar opções e valores?`);
+      });
+    });
+
+    // Força todas as imagens das coleções/grandes cards para kayfolhudo.png
+    document.querySelectorAll(".collection .img").forEach(x=>{
+      x.style.backgroundImage = `url('${SITE_IMAGE}')`;
+    });
+    document.querySelectorAll(".pImg").forEach(x=>{
+      x.style.backgroundImage = `url('${SITE_IMAGE}')`;
+    });
+
+    el("year").textContent = new Date().getFullYear();
+    renderProducts();
+  </script>
+</body>
+</html>
